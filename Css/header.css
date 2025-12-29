@@ -1,0 +1,43 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header ul {
+  list-style: none;
+  width: 280px;
+  height: 104px;
+}
+
+#cardprofile {
+  display: flex;
+  gap: 32px;
+  justify-content: center;
+  align-items: center;
+  width: 592px;
+  height: 176px;
+}
+
+div#cardprofile img {
+  height: 176px;
+  width: 176px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+div.description {
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+  height: 168px;
+}
+
+div.description h1 {
+  font-size: 32px;
+}
+
+div.description p {
+  font-size: 14px;
+  line-height: 200%;
+}
