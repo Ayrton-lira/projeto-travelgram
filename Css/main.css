@@ -1,0 +1,14 @@
+main {
+  padding-block: 20px;
+}
+
+main ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+main img {
+  height: 286px;
+  width: 286px;
+}
